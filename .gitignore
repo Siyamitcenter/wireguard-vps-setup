@@ -1,0 +1,12 @@
+# Generated on the server — never commit keys or client configs.
+*.conf
+*privatekey*
+*publickey*
+client-*
+wg0.conf
+*.key
+
+
+
+
+
